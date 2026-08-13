@@ -1,3 +1,6 @@
+<img width="1918" height="888" alt="Screenshot 2026-08-13 104610" src="https://github.com/user-attachments/assets/8ce1f302-7a45-4b2e-ba77-a90fea849d6c" />
+<img width="1901" height="906" alt="Screenshot 2026-08-13 110606" src="https://github.com/user-attachments/assets/e74bdb92-231b-4ffc-8860-328e7140b9d5" />
+<img width="1895" height="899" alt="Screenshot 2026-08-13 110550" src="https://github.com/user-attachments/assets/0e563aec-ce68-417d-a7ce-2b6838eaeb26" />
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
